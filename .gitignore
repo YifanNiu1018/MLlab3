@@ -1,0 +1,58 @@
+# NLTK 数据目录（数据文件较大，不需要提交到 git）
+nltk_data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# 模型文件
+models/
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# 实验结果
+results/
+*.json
+*.csv
+*.log
+
+# 数据文件（如果数据较大）
+data/*.jsonl
+data/*.json
+data/*.zip
+data/*.tar.gz
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 环境
+.env
+.env.local
+venv/
+env/
+
+# API 密钥配置文件
+config.ini
+api_keys.txt
+*.key
+
+docs/
+genFake/
+
+
