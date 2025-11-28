@@ -25,10 +25,8 @@ results/
 *.log
 
 # 数据文件（如果数据较大）
-data/*.jsonl
-data/*.json
-data/*.zip
-data/*.tar.gz
+data/
+!data/README.md
 
 # IDE
 .vscode/
